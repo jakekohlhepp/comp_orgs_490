@@ -1,0 +1,25 @@
+# Files built from Overleaf and published here (and to Canvas, if set up).
+#
+# One pattern per line. * matches anything; ".tex" is optional.
+# Only top-level files in the Overleaf project are considered.
+# Anything with "answer", "solution" or "_key" in its name is never
+# published, even if it matches a line below.
+# A file that isn't listed stays private; it shows up in each run's summary
+# under "Not on publish_list.txt" so new files don't go unnoticed.
+#
+# To publish a new exam after it's been given, add its name here
+# (and remove any line in .gitignore that blocks it).
+
+slides_*
+boardwork_*
+ps[0-9]
+supplemental_notes_performancepay
+
+# Past exams
+midterm_spring2024
+midterm_spring2025
+midterm_maymester2025
+finalexam_spring2024_sect1
+finalexam_spring2024_sect2
+finalexam_spring2025
+finalexam_maymester2025
