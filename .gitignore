@@ -6,3 +6,6 @@ slides_lecture1_intro.pdf
 midterm1*
 midterm2*
 finalexam_spring2026*
+# Keep the sync automation tracked (the **/ rule above ignores every folder)
+!.github/
+!.github/**

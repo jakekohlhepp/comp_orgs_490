@@ -1,0 +1,72 @@
+# Pulls the course's Overleaf project, builds the files listed in
+# .github/publish_list.txt with XeLaTeX, commits them here, and uploads
+# changed PDFs to Canvas. See .github/SYNC.md.
+
+name: Sync from Overleaf
+
+on:
+  schedule:
+    - cron: "17 7 * * *"   # nightly, about 2-3am Eastern
+  workflow_dispatch:
+    inputs:
+      force_rebuild:
+        description: "Rebuild even if Overleaf hasn't changed"
+        type: boolean
+        default: false
+      force_canvas_upload:
+        description: "Re-upload every PDF to Canvas"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: overleaf-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    container:
+      image: texlive/texlive:latest
+    env:
+      OVERLEAF_PROJECT_ID: 651236bbaee9684928b64e8e   # compensation_organizations_1w
+      CANVAS_BASE_URL: https://uncch.instructure.com
+      CANVAS_COURSE_ID: "136259"                     # ECON482.001.SP27; number in the course's Canvas URL; blank = skip Canvas
+      CANVAS_FOLDER: Synced from Overleaf            # Canvas Files folder the PDFs go into
+      CANVAS_USAGE_JUSTIFICATION: ""                 # e.g. own_copyright, if Canvas requires usage rights to publish
+    steps:
+      - name: Install git and Python
+        run: |
+          apt-get update -qq
+          apt-get install -y -qq --no-install-recommends git ca-certificates python3 > /dev/null
+
+      - uses: actions/checkout@v4
+
+      - name: Sync
+        id: sync
+        env:
+          OVERLEAF_TOKEN: ${{ secrets.OVERLEAF_TOKEN }}
+          CANVAS_TOKEN: ${{ secrets.CANVAS_TOKEN }}
+          FORCE_REBUILD: ${{ inputs.force_rebuild && '1' || '' }}
+          FORCE_CANVAS_UPLOAD: ${{ inputs.force_canvas_upload && '1' || '' }}
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          python3 .github/scripts/sync.py
+
+      # Runs even if some files failed, so the ones that built still get published.
+      - name: Commit and push
+        if: ${{ !cancelled() }}
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          paths="$RUNNER_TEMP/paths_to_commit.txt"
+          if [ ! -s "$paths" ]; then echo "Nothing to commit."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add --pathspec-from-file="$paths"
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git commit -q -m "Sync from Overleaf $(cat "$RUNNER_TEMP/overleaf_head_short" 2>/dev/null)"
+          git pull -q --rebase
+          git push -q
