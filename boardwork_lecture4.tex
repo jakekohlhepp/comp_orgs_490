@@ -13,13 +13,13 @@
 \maketitle
 
 
-We will tackle this problem in exactly the same fashion as we tackled effort-based pay. We begin by deriving the certainty equivalent of wages for the worker. Unlike effort-based pay, performance pay involves uncertainty because $y$ includes noise/uncertainty that is otuside the worker's control.
+We will tackle this problem in exactly the same fashion as we tackled effort-based pay. We begin by deriving the certainty equivalent of wages for the worker. Unlike effort-based pay, performance pay involves uncertainty because $y$ includes noise/uncertainty that is outside the worker's control.
 
 The worker has exponential utility with parameter $r$ and everything is normal. So we can use the formula introduced in the toolkit lecture:
 \[\text{wage certainty equivalent} = \mu -r \frac{\sigma^2}{2}=E[w]- r \frac{Var(w)}{2}\]
 To use the formula we compute the objects $E[w], var(w)$. First the expectation:
 \[E[w] = E[\alpha+\beta y] = E[\alpha + \beta e + \beta \epsilon]=\alpha+ \beta e   \]
-This is the same as effort-based pay! However, we now also have to deal with ucnertainty:
+This is the same as effort-based pay! However, we now also have to deal with uncertainty:
 \[Var(w) = Var(\alpha + \beta y)\]
 Now, we need to remember some properties from statistics. First, a constant is always independent of a random variable. Second, when two objects are added together and they are independent, the variance of the sum is the sum of the variance. This means that:
 \[ Var(\alpha + \beta y)=Var(\alpha) + Var(\beta y)\]
@@ -45,20 +45,20 @@ We now backwards induct again and ask under what condition does the worker accep
 \[u(accept)=\alpha+ \beta e - r\frac{\beta^2 \sigma^2}{2} - c(e) \geq \bar u \]
 We now use the same argument as we did with effort-based pay to say that $\alpha$ should be set as low as possible so that this inequality is an equality. As we showed before, $\alpha$ does not impact effort at all. It only impacts whether the worker accepts the wage scheme. Among all $\alpha$ such that the worker accepts, firm profit decreases with $\alpha$. So the firm sets $\alpha$ as low as possible such that the worker still accepts:
 \[\alpha+ \beta e - r\frac{\beta^2 \sigma^2}{2} - c(e) = \bar u \leftrightarrow \alpha = \bar u + c(e)-\beta e+r\frac{\beta^2 \sigma^2}{2}   \]
-As we can see, the base salary now includes a wage-premium term. The firm must compensate the worker for the uncertainty that performance pay induces. This will be a main driver of inefficiency. Now on to the next step: we plug this into firm profit:
+As we can see, the base salary now includes a risk-premium term. The firm must compensate the worker for the uncertainty that performance pay induces. This will be a main driver of inefficiency. Now on to the next step: we plug this into firm profit:
 \begin{align}
     \pi&= E[y-w]\\
     &= E[e+\epsilon - \beta (e+\epsilon) -\alpha ]\\
-    &= e - \beta(e) e -[\bar u + c(e)-\beta e+r\frac{\beta^2 \sigma^2}{2}\\
-    &= e  -\bar u - c(e)-r\frac{\beta^2 \sigma^2}{2}]
+    &= e - \beta e -[\bar u + c(e)-\beta e+r\frac{\beta^2 \sigma^2}{2}]\\
+    &= e  -\bar u - c(e)-r\frac{\beta^2 \sigma^2}{2}
 \end{align}
 Surplus looks different under performance pay. Because the worker dislikes risk, surplus is impacted negatively by stronger incentives which are required for more effort. 
 
 
-At this point we can either substitute $\beta = c'(e)$ and maximize over $\beta$ or we can keep everything as is and maximize over effort $e$, with the understanding that the firm using $\beta$ to induce the effort it wants (not actually choosing effort directly). I will go the second route:
+At this point we can either substitute $\beta = c'(e)$ and maximize over $\beta$ or we can keep everything as is and maximize over effort $e$, with the understanding that the firm uses $\beta$ to induce the effort it wants (not actually choosing effort directly). I will go the second route:
 \[\max_e e  -\bar u - c(e)-r\frac{c'(e)^2 \sigma^2}{2}\]
 The first-order condition is (remembering the chain rule):
-    \[[e]:  1-r\sigma^2 c'(e)c''(e)-c'(e)=0 \leftrightarrow c'(e) = 1-c'(e)[r\sigma^2c''(e)+1]=0 \]
+    \[[e]:  1-r\sigma^2 c'(e)c''(e)-c'(e)=0 \leftrightarrow 1-c'(e)[r\sigma^2c''(e)+1]=0 \]
     \[\leftrightarrow c'(e)=\frac{1}{1+r\sigma^2c''(e)} \]
      Remembering that $c'(e)=\beta$, we have that:
      \[\beta_P = c'(e_P) = \frac{1}{1+r\sigma^2c''(e_P)}\]

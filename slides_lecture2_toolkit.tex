@@ -248,7 +248,7 @@
         \begin{itemize}
             \item b has lower average than a: $E[X_a]=50>49=E[X_b]$. 
             \item But a has higher variance than b: $Var(X_a)=2500>0=Var(X_b)$.
-            \item So if you dislike variance or uncertainty, you will prefer a.
+            \item So if you dislike variance or uncertainty, you will prefer b.
             \item $E[X_c]=48<49<50$: in terms of expected money, c is worse than both a and b.
             \item However, the variance of c is higher: $Var(X_c) \approx 7296>2500>0$.
             \item You will only choose c if you like uncertainty/risk.
@@ -256,7 +256,7 @@
         \item A rough interpretation of the results:
         \begin{itemize}
             \item If you chose b you are \textit{risk averse}: you dislike uncertainty/risk, and are willing to pay to reduce it
-            \item If you chose a you are either \textit{risk neutral}
+            \item If you chose a you are \textit{risk neutral} (or only mildly risk averse)
             \item If you chose c you are \textit{risk loving}
         \end{itemize}
     \item We will assume people are risk averse or risk neutral.
@@ -323,7 +323,7 @@ A person with expected utility function $u$ is...
     
     \end{wideitemize}
 
-           \item What happens when $r \to 0$? Using L'Hopital's rule:
+           \item What happens when $r \to 0$? Using L'H\^opital's rule:
        \[\lim_{r \to 0}  \frac{1-e^{-r x}}{r} = x\]
        So we have risk neutrality!
        
@@ -371,7 +371,7 @@ A person with expected utility function $u$ is...
     \item Therefore it is a tool, but not the point, of this class.
     \item I do not require you to learn the definitions of Nash equilibrium, best responses, etc.
     \item However, if you want to go to econ. grad school this can be useful.
-    \item I do require you to make either mathematical and/or verbal arguments.
+    \item I do require you to make mathematical and/or verbal arguments.
     \item For tests, I will only ask you to solve models we solved in class (sometimes with slight modifications).
 \end{wideitemize}
     
@@ -449,8 +449,8 @@ There is a tricky riddle that we will use to illustrate backwards induction.
     \item Start from the end of the game. If P5 gets to make a proposal, then they are the last pirate left. They propose 100 coins for themselves and get it!\pause
     \item Rolling back, P4 needs pirate 5's vote for a strict majority. There is no way to get it since P5 knows they get 100 coins if they throw off P4. Thus P4 can propose anything, and P5 always rejects.\pause
     \item Roll back. P3 needs 1 other vote to get a majority. The easiest person to convince is pirate 4, since pirate 4 gets thrown off if the game continues. To get P4's vote P3 can get away with giving P4 0 coins. P3 proposes 0 for all other pirates and 100 for themselves.\pause
-    \item Roll back. P2 needs to get two votes. All pirates except P3 get 0 coins if the game continues, so P2 proposes 1 coin to P1 and 1 coin to P4 and keeps 98.\pause
-    \item Roll back. P1 needs two other votes. P3 is the cheapest to convince. P1 and P4 are next cheapest, and P1 need only convince one. So P1 proposes 0 for P2 and P5, P3 1, and P4 2 and keeps 97!
+    \item Roll back. P2 needs to get two votes. All pirates except P3 get 0 coins if the game continues, so P2 proposes 1 coin to P4 and 1 coin to P5 and keeps 98.\pause
+    \item Roll back. P1 needs two other votes. P3 is the cheapest to convince. P4 and P5 are next cheapest, and P1 need only convince one. So P1 proposes 0 for P2 and P5, P3 1, and P4 2 and keeps 97!
 \end{wideitemize}
 \end{frame}
 

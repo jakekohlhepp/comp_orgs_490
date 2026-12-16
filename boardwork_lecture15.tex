@@ -18,7 +18,7 @@
 We propose the following strategies for the firm and the worker, and subsequently check that the strategies form a sub-game perfect Nash equilibrium using the one-shot deviation principle:
 
 \begin{itemize}
- \item \textbf{Worker strategy:} Choose $e_t=H$ if $w_{\tau}\geq w_h$ for all $\tau \leq t$. Otherwise, choose $e_t=R$.
+ \item \textbf{Worker strategy:} Choose $e_t=H$ if $w_{\tau}\geq w_H$ for all $\tau \leq t$. Otherwise, choose $e_t=R$.
 \begin{itemize}
     \item \textbf{In words:} exert high effort as long as the high wage is offered.
 \end{itemize}
@@ -50,9 +50,9 @@ When trust has been broken ($s=B$), not deviating for the firm means offering $w
 \[\Pi(w_L,B) = \sum_{t=0}^{\infty} \delta^t 0=0\]
 \textbf{Worker.} When trust has not been broken ($s=T$), not deviating for the worker means exerting high effort today and expecting trust to continue tomorrow. This yields the high wage $w_H$ less effort cost today, tomorrow and forever after:
 \[U(H, T) = \sum_{t=0}^{\infty} \delta^t(w_H-c)=\frac{w_H-c}{1-\delta} \]
-When trust has been broken ($s=B$), no deviating for the worker means rejecting the job today and expecting trust to continue being broken tomorrow. This yields the outside option today and forever after:
-\[U(R, T) = \sum_{t=0}^{\infty} \delta^t \bar u=\frac{\bar u}{1-\delta} \]
-Notice that calendar time is irrelevant for firm and worker payoffs. Only the state fo the world matters. This is a consequence of our strategy, which features eternal consequences.
+When trust has been broken ($s=B$), not deviating for the worker means rejecting the job today and expecting trust to continue being broken tomorrow. This yields the outside option today and forever after:
+\[U(R, B) = \sum_{t=0}^{\infty} \delta^t \bar u=\frac{\bar u}{1-\delta} \]
+Notice that calendar time is irrelevant for firm and worker payoffs. Only the state of the world matters. This is a consequence of our strategy, which features eternal consequences.
 
 \section{One-Shot Deviation Payoffs}
 
@@ -66,10 +66,10 @@ Consider the first one-shot deviation. Notice that if the firm pays a wage above
 \[\Pi(0,T)= \sum_{t=0}^\infty \delta^t 0 = 0\]
 The firm has no incentive to deviate this way if:
 \[ \Pi(w_H, T) \geq \Pi(0,T)  \leftrightarrow  \frac{v-w_H}{1-\delta}  \geq 0 \leftrightarrow v \geq w_H \]
-This condition depend son $w_H$ so we do not yet know if it holds. We will return to it later.
+This condition depends on $w_H$ so we do not yet know if it holds. We will return to it later.
 
 Consider the second deviation. If the firm offers a higher wage when trust is already broken, any wage between 0 and $\bar u$ has no consequence for payoffs: the worker continues to reject. Any wage $w_t\geq \bar u$ causes the worker to accept and exert low effort, which generates negative profit today. Thus this deviation at best does not change profit and at worst strictly decreases it relative to not deviating. Formally, there is always no incentive to deviate this way:
-\[ \pi(\bar u, B) \leq 0 \leq \Pi(w_L,B) \]
+\[ \Pi(\bar u, B) \leq 0 \leq \Pi(w_L,B) \]
 
 The worker has two different one-shot deviations:
 
@@ -79,7 +79,7 @@ The worker has two different one-shot deviations:
 \end{enumerate}
 
 Consider the first deviation. The worker can switch either to rejecting ($e_t=R$) or low effort ($e_t=L$). Both deviations yield the same broken trust tomorrow, but $e_t=L$ yields a wage that is at least the outside option and no effort cost, so it is sufficient to check deviating to $e_t=L$. Deviating to $e_t=L$ allows the worker to receive $w_H$ today without any effort cost, but involves breaking trust tomorrow and therefore being offered the low wage and taking the outside option $\bar u$ tomorrow and forever after. Therefore the payoff from the deviation is:
-\[U(L, T) = w_H - \delta \frac{\bar u}{1-\delta} \]
+\[U(L, T) = w_H + \delta \frac{\bar u}{1-\delta} \]
 The worker compares this to the utility from not deviating which we already calculated:
 \[  U(H, T) \geq U(L,T) \leftrightarrow  \frac{w_H-c}{1-\delta}  \geq w_H + \delta \frac{\bar u}{1-\delta} \leftrightarrow  w_H-c \geq (1-\delta)w_H +\delta \bar u \]
 Isolating $w_H$ yields another constraint on $w_H$ under which the worker will not want to deviate this way:
@@ -89,7 +89,7 @@ We finally consider the second deviation. When trust is already broken, both pos
 \[U(L, B) = w_L+ \delta \frac{\bar u}{1-\delta}= \delta \frac{\bar u}{1-\delta}\]
 Comparing this to not deviating (rejecting) given broken trust:
 \[  U(R,B) \geq U(L,B) \leftrightarrow   \frac{\bar u}{1-\delta} \geq \delta \frac{\bar u}{1-\delta}\]
-We notice that this inequality is always true! so the worker never has an incentive to deviate.
+We notice that this inequality is always true! So the worker never has an incentive to deviate.
 
 \section{Putting it All Together}
 

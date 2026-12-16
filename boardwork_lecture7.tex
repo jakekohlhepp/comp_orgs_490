@@ -62,13 +62,13 @@ Now we plug this into the firm's profit, along with the fact that $\beta=c'(e_1)
 \end{align*}
 As before, the firm maximizes this expression. 
 \[\max_{e_1, \gamma} e_1 -\bar u -r \frac{[c'(e_1)]^2 ( \sigma_1^2+ (1-\gamma)^2\sigma_s^2 +\gamma^2 \sigma_2^2 )}{2} -c(e_1 )\]
-Unlike before, notice that the firm has two objects it can control: effort and $\gamma$. We need to take two FOCs. let's start with $e_1$ because it is more familiar:
+Unlike before, notice that the firm has two objects it can control: effort and $\gamma$. We need to take two FOCs. Let's start with $e_1$ because it is more familiar:
 \[[e_1]: 1 - c'(e_1) -r ( \sigma_1^2+ (1-\gamma)^2\sigma_s^2 +\gamma^2 \sigma_2^2 )c'(e_1)c''(e_1)=0\]
 
 Simplifying:
 \[ 1 = c'(e_1)\bigg (1+r  ( \sigma_1^2+ (1-\gamma)^2\sigma_s^2 +\gamma^2 \sigma_2^2 )c''(e_1) \bigg )\]
 \[ \frac{1}{1+r  ( \sigma_1^2+ (1-\gamma)^2\sigma_s^2 +\gamma^2 \sigma_2^2 )c''(e_1)} = c'(e_1)=\beta_{rel}\]
-If we squint at this we will see this looks just like our normal expression, but with more ``variance-related" terms. However, we are not done. The firm also gets to choose $\gamma$. We need to go all the way back to the profit expression.
+If we squint at this we will see this looks just like our normal expression, but with more ``variance-related'' terms. However, we are not done. The firm also gets to choose $\gamma$. We need to go all the way back to the profit expression.
 \[\max_{e_1, \gamma} e_1 -\bar u -r \frac{\beta(e_1)^2 ( \sigma_1^2+ (1-\gamma)^2\sigma_s^2 +\gamma^2 \sigma_2^2 )}{2} -c(e_1 )\]
 
 Before taking the FOC, notice that only the big variance term depends on $\gamma$, and even further, only the inside part of that expression depends on it. Thus we can zoom in on that part of the profit expression. The FOC for $\gamma$ is:
@@ -93,7 +93,7 @@ Simplifying:
 %     &= w(y) \text{ (From the performance pay lecture})
 % \end{align*}
 
-% So we notice that by relabeling things, relative performance pay is essentially just performance pay with a``new" nosie term which we call $\epsilon_{TOTAL}$. What are the properties of this noise term? Well, because 
+% So we notice that by relabeling things, relative performance pay is essentially just performance pay with a``new'' nosie term which we call $\epsilon_{TOTAL}$. What are the properties of this noise term? Well, because 
 % $\epsilon_{TOTAL}=-\gamma e_2+(1-\gamma)v_s + v_1 - \gamma v_2$, we know it is just the sum of a constant and a linear combination of normal random variables with mean 0. Therefore we know that $\epsilon_{TOTAL}\sim N(-\gamma e_2, \sigma^2_{TOTAL})$. We can compute its variance directly using the properties of variance (and the fact that all of the $v$ variables are independent):
 % \[\sigma_{TOTAL}^2=Var(\epsilon_{TOTAL})=Var(-\gamma e_2+(1-\gamma)v_s + v_1 - \gamma v_2) = (1-\gamma)^2 \sigma^2_s + \sigma^2_1 +\gamma^2 \sigma^2_2\]
 
@@ -131,10 +131,10 @@ Simplifying:
 
 We can actually use the ideas from relative performance evaluation to ask a more general question. Suppose that $y_2$ is not necessarily the performance of another worker, but rather some piece of data. We wish to understand whether it should be incorporated in the wage. Formally, if the wage is given by:
 \[w(y_1, y_2)= \alpha+\beta y_1 + b y_2 \]
-then using the information is setting $b\neq 0$. We can easly just do a change of variables, and define $b= -\beta \gamma$, and we are back to our old setup:
+then using the information is setting $b\neq 0$. We can easily just do a change of variables, and define $b= -\beta \gamma$, and we are back to our old setup:
 \[w(y_1, y_2)= \alpha+\beta y_1 -\beta \gamma y_2 = \alpha +\beta (y_1-\gamma y_2) \]
 
-We now from the work we have done already that the optimal $\beta$ is positive because:
+We know from the work we have done already that the optimal $\beta$ is positive because:
 \[\beta_{rel} = \frac{1}{1+r \sigma^2_{TOTAL} c''(e_{rel})}>0 \]
 We also know that the optimal $\gamma$ is given by:
 \[\gamma_{rel} = \frac{\sigma_s^2}{\sigma_s^2+\sigma_2^2} >0\]

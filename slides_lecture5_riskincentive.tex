@@ -191,7 +191,7 @@
 \begin{theorem}
         When wages depend only on output, effort is $e_{p}$ which solves 
         \[c'(e_{p})= \frac{1}{1+r \sigma^2 c''(e_{p})}\]
-        and $\beta_{p} =c'(e_{p}),\alpha_{p} =\bar u - \beta_{p} e_{p}+r \beta^2\sigma^2/2+c(e_{p})$.
+        and $\beta_{p} =c'(e_{p}),\alpha_{p} =\bar u - \beta_{p} e_{p}+r \beta_{p}^2\sigma^2/2+c(e_{p})$.
     \end{theorem}
     \begin{wideitemize}
         \item Focus on: $c'(e_{p})= \frac{1}{1+r \sigma^2 c''(e_{p})}$
@@ -225,7 +225,7 @@
 %     \begin{theorem}
 %         When wages depend only on output, effort is $e_{p}$ which solves 
 %         \[c'(e_{p})= \frac{1}{1+r \sigma^2 c''(e_{p})}\]
-%         and $\beta_{p} =c'(e_{p}),\alpha_{p} =\bar u - \beta_{p} e_{p}+r \beta^2\sigma^2/2+c(e_{p})$.
+%         and $\beta_{p} =c'(e_{p}),\alpha_{p} =\bar u - \beta_{p} e_{p}+r \beta_{p}^2\sigma^2/2+c(e_{p})$.
 %     \end{theorem}
 
 %     \begin{wideitemize}
@@ -260,8 +260,8 @@
 
     \begin{align*}
         \pi_p &= e_p-c(e_p)-\frac{r\beta^2_p \sigma^2}{2}-\bar u\\
-        &= \frac{1}{1+r \sigma^2} - \frac{1}{2(1+r \sigma^2)} - r\sigma^2\frac{1}{2(1+r \sigma^2)} -\bar u\\
-        &= \frac{1}{1+r \sigma^2} \bigg ( 1- \frac{1}{2(1+r \sigma^2)}-r\sigma^2\frac{1}{2(1+r \sigma^2)}-\bar u\\
+        &= \frac{1}{1+r \sigma^2} - \frac{1}{2(1+r \sigma^2)^2} - r\sigma^2\frac{1}{2(1+r \sigma^2)^2} -\bar u\\
+        &= \frac{1}{1+r \sigma^2} \bigg ( 1- \frac{1}{2(1+r \sigma^2)}-r\sigma^2\frac{1}{2(1+r \sigma^2)} \bigg )-\bar u\\
         &= \frac{1}{1+r \sigma^2} \bigg ( 1- \frac{1+r\sigma^2}{2(1+r \sigma^2)} \bigg )-\bar u\\
         &=\frac{1}{1+r \sigma^2} \bigg ( \frac{2(1+r \sigma^2)}{2(1+r \sigma^2)}- \frac{1+r\sigma^2}{2(1+r \sigma^2)} \bigg )-\bar u\\
         &=\frac{1}{1+r \sigma^2} \bigg (  \frac{1+r\sigma^2}{2(1+r \sigma^2)} \bigg )-\bar u\\
@@ -276,7 +276,7 @@
 
 \begin{wideitemize}
     \item Suppose the firm can use performance pay or some alternative with profit $\pi_{alt}$.
-    \item It will choose performance paif if:
+    \item It will choose performance pay if:
     \[\pi_p = \frac{1}{2}\frac{1}{1+r \sigma^2}-\bar u \geq \pi_{alt}\]
     \item As $\sigma^2$ rises, performance pay becomes less likely.
     \item This is a testable implication of the risk-incentive trade-off.
@@ -295,20 +295,20 @@
 \end{frame}
 
 
-\begin{frame}{``Moral hazard and risk spreading in partnerships" (Gaynor and Gertler 1995)}
+\begin{frame}{``Moral hazard and risk spreading in partnerships'' (Gaynor and Gertler 1995)}
     \begin{wideitemize}
         \item Setting is medical group practices.
         \item At time of article, 61\% of physicians worked in group settings.
         \item In these groups, physicians are co-owners making decisions together, including fees and resource allocations.
-        \item Physicians have specialties but demand can be highly variable across specialties (exmaple?)
+        \item Physicians have specialties but demand can be highly variable across specialties (example?)
         \item Data shows how much compensation depends on output (1-10), size of group, price of an office visit, and a measure of physician risk aversion.
     \end{wideitemize}
 \end{frame}
 
 
-\begin{frame}{``Moral hazard and risk spreading in partnerships" (Gaynor and Gertler 1995)}
+\begin{frame}{``Moral hazard and risk spreading in partnerships'' (Gaynor and Gertler 1995)}
     \begin{wideitemize}
-        \item Concern: self-reported measure of risk aversion may just reflect what physician experiences rather than what they ``want."
+        \item Concern: self-reported measure of risk aversion may just reflect what physician experiences rather than what they ``want.''
         \item Alleviated: risk aversion measure is negatively correlated with performance pay measure.
         \item 10\% increase in incentives leads to 3.5\% more visits.
         \item Price decreases demand (why is this a good sign?)
@@ -316,9 +316,9 @@
 \end{frame}
 
 
-\begin{frame}{``Moral hazard and risk spreading in partnerships" (Gaynor and Gertler 1995)}
+\begin{frame}{``Moral hazard and risk spreading in partnerships'' (Gaynor and Gertler 1995)}
     \begin{wideitemize}
-        \item Varying risk aversion variable across full range alters ofice visits by over 877 per year.
+        \item Varying risk aversion variable across full range alters office visits by over 877 per year.
         \item The most risk averse physicians make about \$11,582 less than the least risk averse.
         \item This is 10\% of mean income.
         \item It is a measure of the efficiency loss of partnerships.
@@ -327,38 +327,38 @@
 
 
 
-\begin{frame}[c]{``Moral hazard and risk spreading in partnerships" (Gaynor and Gertler 1995)}
+\begin{frame}[c]{``Moral hazard and risk spreading in partnerships'' (Gaynor and Gertler 1995)}
 \centering
 \includegraphics[width=0.7\textwidth]{pictures/demand_physicians.png}
 \end{frame}
 
-\begin{frame}[c]{``Moral hazard and risk spreading in partnerships" (Gaynor and Gertler 1995)}
+\begin{frame}[c]{``Moral hazard and risk spreading in partnerships'' (Gaynor and Gertler 1995)}
 \centering
 \includegraphics[width=0.7\textwidth]{pictures/physicians_comp_demand.png}
 \end{frame}
-\begin{frame}{``Moral hazard and risk spreading in partnerships" (Gaynor and Gertler 1995)}
+\begin{frame}{``Moral hazard and risk spreading in partnerships'' (Gaynor and Gertler 1995)}
 \centering
 \includegraphics[width=0.9\textwidth]{pictures/physicians_riskspreading.png}
 \end{frame}
 
 
-\begin{frame}{``Is a Higher Calling Enough? Incentive Compensation in the Church" (Hartzell, Parsons, Yermack 2010)}
+\begin{frame}{``Is a Higher Calling Enough? Incentive Compensation in the Church'' (Hartzell, Parsons, Yermack 2010)}
 
 \begin{wideitemize}
-    \item Recall the setting: Methodist ministers whoa re rotated but have their pay set by their congregation.
-    \item The paper shows evidence that Methodist ministers pay is consistent with pay for performance.
+    \item Recall the setting: Methodist ministers who are rotated but have their pay set by their congregation.
+    \item The paper shows evidence that Methodist ministers' pay is consistent with pay for performance.
     \item Ministers get more pay for adding more people to their church.
     \item Let's focus on the portions related to the risk-incentive trade-off.
 \end{wideitemize}
 \end{frame}
 
-\begin{frame}{``Is a Higher Calling Enough? Incentive Compensation in the Church" (Hartzell, Parsons, Yermack 2010)}
+\begin{frame}{``Is a Higher Calling Enough? Incentive Compensation in the Church'' (Hartzell, Parsons, Yermack 2010)}
 
 \begin{wideitemize}
     \item The paper actually tests the risk-incentive trade-off two ways:
     \begin{wideitemize}
         \item By estimating how volatile each church location's membership is over 43 years.
-        \item By comparing oil-driven locations vs. non-oil drivne locations
+        \item By comparing oil-driven locations vs. non-oil driven locations
     \end{wideitemize}
     \item Both methods have problems (they are not the core result of the paper).
     \item But both point towards the existence of the risk-incentive trade-off.
@@ -370,9 +370,9 @@
 \begin{wideitemize}
     \item Idea: use the entire time series of 43 years to compute the standard deviation of membership changes.
     \item In our performance pay model, this is a proxy for $\sigma^2$ if we assume that effort does not change much over time.
-    \item The authors classify a church as ``High Volatility" if the church's standard deviation is above the median.
-    \item ``High Volatility" churches pay on average \$10.75 less per new member than the rest.
-    \item This is 50\% less ``bonus" ($\beta$)
+    \item The authors classify a church as ``High Volatility'' if the church's standard deviation is above the median.
+    \item ``High Volatility'' churches pay on average \$10.75 less per new member than the rest.
+    \item This is 50\% less ``bonus'' ($\beta$)
     \item One issue: perhaps at volatile churches the value of a member is just less (the coefficient on $e$ is smaller) so they use lower incentives.    
 \end{wideitemize}
 \end{frame}
@@ -389,7 +389,7 @@
 \begin{frame}{Hartzell, Parsons, Yermack 2010: Oil Booms}
 \begin{wideitemize}
     \item Idea: use oil booms as proxy for volatility.
-    \item This is ``better" because oil booms are an exogenous or external factor impacting attendance.
+    \item This is ``better'' because oil booms are an exogenous or external factor impacting attendance.
     \item Boom and bust clearly bring people in and out (direct cyclical effect).
     \item But also, as a town gets richer from oil, attendance may also drop.
 \end{wideitemize}
@@ -405,19 +405,19 @@
 \section{Evidence Against the Risk-Incentive Trade-Off}
 
 
-\begin{frame}[c]{``The Tenous Trade-off Between Risk and Incentives" (Prendergast 2002)}
+\begin{frame}[c]{``The Tenuous Trade-off Between Risk and Incentives'' (Prendergast 2002)}
 \centering
     \includegraphics[width=0.9\textwidth]{pictures/ceos_tenous.png}
 \end{frame}
 
 
-\begin{frame}[c]{``The Tenous Trade-off Between Risk and Incentives" (Prendergast 2002)}
+\begin{frame}[c]{``The Tenuous Trade-off Between Risk and Incentives'' (Prendergast 2002)}
 The amount sharecroppers keep ($\beta$) is positively associated with noise ($\sigma^2$).
 \centering
     \includegraphics[width=0.9\textwidth]{pictures/sharecroppers.png}
 \end{frame}
 
-\begin{frame}[c]{``Incentive Contracting and the Franchise Design.” (Lafontaine and Slade (2001))}
+\begin{frame}[c]{``Incentive Contracting and the Franchise Decision'' (Lafontaine and Slade 2001)}
 \centering
     \includegraphics[width=0.9\textwidth]{pictures/franchise_risk.png}
 \end{frame}
@@ -436,7 +436,7 @@ The amount sharecroppers keep ($\beta$) is positively associated with noise ($\s
 
 
 
-\small Supporting source: ``The Tenous Trade-off Between Risk and Incentives" (Prendergast 2002)
+\small Supporting source: ``The Tenuous Trade-off Between Risk and Incentives'' (Prendergast 2002)
 
     
 \end{frame}
@@ -451,7 +451,7 @@ The amount sharecroppers keep ($\beta$) is positively associated with noise ($\s
     \item The key observation is that the maximum of random variables generally depends on variance.
 \end{wideitemize}
 
-\small Supporting source: ``The Tenous Trade-off Between Risk and Incentives" (Prendergast 2002)
+\small Supporting source: ``The Tenuous Trade-off Between Risk and Incentives'' (Prendergast 2002)
 
     
 \end{frame}
@@ -460,16 +460,16 @@ The amount sharecroppers keep ($\beta$) is positively associated with noise ($\s
 \begin{frame}{Choosing What to Do}
 
 \begin{wideitemize}
-     \item For two normal random variables with mean 0 and variance $\sigma^2$ we have:
-    \[E[\max\{\epsilon_1, \epsilon_2\}]=\frac{\sigma}{\pi} \]
-    \item So ``delegation" using performance pay $w(y)$ (option 2) becomes better relative to effort-based pay and command and control (option 1) when variance is larger.
+     \item For two independent normal random variables with mean 0 and variance $\sigma^2$ we have:
+    \[E[\max\{\epsilon_1, \epsilon_2\}]=\frac{\sigma}{\sqrt{\pi}} \]
+    \item So ``delegation'' using performance pay $w(y)$ (option 2) becomes better relative to effort-based pay and command and control (option 1) when variance is larger.
     \item This overturns our earlier result and suggests a positive relationship between risks and performance pay!
-    \item CEOs, franchising, etc. requires making complex decisions with situation-specific knowledge.
+    \item CEOs, franchising, etc. require making complex decisions with situation-specific knowledge.
 \end{wideitemize}
 
 
 
-\small Supporting source: ``The Tenuous Trade-off Between Risk and Incentives" (Prendergast 2002)
+\small Supporting source: ``The Tenuous Trade-off Between Risk and Incentives'' (Prendergast 2002)
 
     
 \end{frame}
@@ -478,15 +478,15 @@ The amount sharecroppers keep ($\beta$) is positively associated with noise ($\s
 
 \begin{wideitemize}
     \item It is typically supervisors, not firms, that measure output via performance evaluations.
-     \item But it is is costly for supervisors to give employees they like bad performance evaluations.
+     \item But it is costly for supervisors to give employees they like bad performance evaluations.
      \item And the cost grows when more is on the line: that is when $\beta$ is higher!
-     \item Therefore stronger incentives (higher $\beta$) makes supervisors less truthful about employee performance.
+     \item Therefore stronger incentives (higher $\beta$) make supervisors less truthful about employee performance.
     \item Example: If you and I are good friends at work, I want you to make more money.
 \end{wideitemize}
 
 
 
-\small Source ``Uncertainty and Incentives" (Prendergast 2002)
+\small Source ``Uncertainty and Incentives'' (Prendergast 2002)
 
     
 \end{frame}
@@ -512,7 +512,7 @@ The amount sharecroppers keep ($\beta$) is positively associated with noise ($\s
 \begin{wideitemize}
     \item How does favoritism impact goal 1 (encouraging effort)?
     \item Suppose a supervisor's favoritism for a person is given by $K$ that just adds to their reported output: $\tilde y = K+ y=K+e+\epsilon$.
-    \item When $K>0$ there is biased towards the person, when $K<0$ they are biased against the person.
+    \item When $K>0$ the supervisor is biased towards the person, when $K<0$ they are biased against the person.
     \item The supervisor and the worker know $K$ exactly.
     \item From the firm's perspective the supervisor's favoritism for a person is given by a random variable $K$ that just adds to their reported output: $\tilde y = K+ y=K+e+\epsilon$.
     \item Suppose on average favoritism is unbiased ($E[K]=0$) and independent of everything else.
@@ -526,7 +526,7 @@ The amount sharecroppers keep ($\beta$) is positively associated with noise ($\s
     \item Then for fixed effort and wages, the worker will receive:
     \[w(\tilde y) = \alpha + \beta \tilde y = \alpha + \beta (K+e+\epsilon )\]
     \item From the perspective of the worker, favoritism is known and just shifts utility by a constant:
-    \[E[w(\tilde y)] = E[\alpha + \beta (K+e)] + E[\beta \epsilon ] = \alpha + \beta e =\beta K \]
+    \[E[w(\tilde y)] = E[\alpha + \beta (K+e)] + E[\beta \epsilon ] = \alpha + \beta e +\beta K \]
     \[Var(w(\tilde y)) = Var(\alpha + \beta (K+e)) + Var(\beta \epsilon )= 0+\beta^2 \sigma^2\]
     \item From the perspective of the firm, profit is:
     \[\pi = E[y - w(\tilde y)] = E[e +\epsilon - \alpha - \beta (K+e+\epsilon ) ] = e-\beta e-\alpha \]
@@ -567,14 +567,14 @@ The amount sharecroppers keep ($\beta$) is positively associated with noise ($\s
      \item In our model, we assumed output is always known.
      \item In reality, output is only sometimes monitored.
      \item Further, it is monitored more often when people suspect slacking/shirking/cheating.
-     \item Consider a model where a supervisors chooses whether to launch an investigation.
+     \item Consider a model where a supervisor chooses whether to launch an investigation.
      \item If no investigation, the worker gets a wage equal to expected output (so a flat salary)
      \item If investigated, they get actual output.
 \end{wideitemize}
 
 
 
-\small Source ``Uncertainty and Incentives" (Prendergast 2002)
+\small Source ``Uncertainty and Incentives'' (Prendergast 2002)
 
     
 \end{frame}
@@ -588,12 +588,12 @@ The amount sharecroppers keep ($\beta$) is positively associated with noise ($\s
      \item The supervisor investigates if the expected benefit of doing so is great enough.
      \item In this setting, greater performance pay ($\beta$) is needed to encourage effort when noise is greater, because we also need to encourage investigations.
      \item Intuitively, noise makes workers think they can get away with it.
-     \item this also generates a positive link between risk and incentives.
+     \item This also generates a positive link between risk and incentives.
 \end{wideitemize}
 
 
 
-\small Source ``Uncertainty and Incentives" (Prendergast 2002)
+\small Source ``Uncertainty and Incentives'' (Prendergast 2002)
 
     
 \end{frame}
@@ -626,7 +626,7 @@ The amount sharecroppers keep ($\beta$) is positively associated with noise ($\s
 % \begin{wideitemize}
 %     \item We assumed that performance/output is always monitored by the firm.
 %     \item In reality, monitoring is less frequent and usually triggered by something.
-%     \item Suppose the firm sometimes knows nothing about $y$ and sometimes gets some ``signal" or impression or ``vibe" about $y$.
+%     \item Suppose the firm sometimes knows nothing about $y$ and sometimes gets some ``signal'' or impression or ``vibe'' about $y$.
 %     \item Importantly vibes or signals or impressions are not contractible or verifiable, so the firm cannot use them to write a compensation contract.
 %     \item The firm can decide to investigate using the signal, and use the results of the investigation to alter pay.
 % \end{wideitemize}
